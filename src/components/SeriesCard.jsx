@@ -31,7 +31,7 @@ return (
   <button className="btn"onClick={handleSave}>{isSaved ? "★ שמורה" : "☆ לשמור" }</button>
   <button className="btn"onClick={handleShow}>{isShow ? "הסתר פרקים" : "הצג פרקים"}</button>
 </div>
-
+{isShow && (<SeasonList seasons={seasons} />)}
 
 
 
