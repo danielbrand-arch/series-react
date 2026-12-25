@@ -34,12 +34,12 @@ if (byYear) {
  <Header platform = {platform} count = {series.length} />
 
  
-<main class="page">
-  <h2 class="page__title">הסדרות {visibleSeries.length}</h2>
+<main className="page">
+  <h2 className="page__title">הסדרות {visibleSeries.length}</h2>
 
-<div class="toolbar">
-  <button onClick={handleAvaiable} class={onlyAvailable ? "btn btn--active" : "btn"}>רק סדרות משודרות</button>
-  <button onClick={handleByYear} class={byYear ? "btn btn--active" : "btn"}>מיון לפי שנה</button>
+<div className="toolbar">
+  <button onClick={handleAvaiable} className={onlyAvailable ? "btn btn--active" : "btn"}>רק סדרות משודרות</button>
+  <button onClick={handleByYear} className={byYear ? "btn btn--active" : "btn"}>מיון לפי שנה</button>
 </div>
 
 <SeriesList series ={visibleSeries}/>

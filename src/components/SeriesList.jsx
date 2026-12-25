@@ -3,7 +3,7 @@ import SeriesCard from "./SeriesCard.jsx";
 function SeriesList ({series}){
 return(
      
-<section class="series-list">
+<section className="series-list">
     
    {series.map((item) => (
           <SeriesCard
