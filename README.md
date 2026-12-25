@@ -1,16 +1,16 @@
-# React + Vite
+SERIES-REACT 
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+How to run:
 
-Currently, two official plugins are available:
+1. Download the Necessary Files to your folder either through Cloning or Downloading.
+2. After Opening the folder with the files you placed in, Run in the console where the folder is located: "npm install" without double quotation to install the Necessary remaining files.
+3. Afterward, Type in the same Console: "npm run dev" To Run the Files on the computer, Which creates the LocalHost of the program that runs on your computer.
+4. Go into your browser and type the LocalHost that it is located. Example: http://localhost:5173/
+5. Your Done, You are able to use the program to your Heart's content.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Questions and Answers for Teacher:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. While the Console did show it was going up, It was not updating in the program real time, Which prevents values from changing normally, Requiring UseState to order to allow changes mid use.
+2. I used the ID of The Episode list itself instead of the usual Index of the JSON, Because SeasonList already made key for it, which doesn't require it's used. However, The ID of the episode was needed due to it being a list of seasons itself.
+3. Changing the original Json itself Would mutate it's original values, losing Data that was stored on it, Which can lead to many bugs and annoyances, Compared to just using a copy, which simply borrows from the existing data and if changed in a middle, would simply read the original DATA again and make changes without issues.
