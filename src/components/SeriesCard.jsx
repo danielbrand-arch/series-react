@@ -24,14 +24,14 @@ return (
     {ended ? (<span className="badge badge--ended">הסתיימה</span>) : (<span className="badge badge--running" >משודרת</span>)}
   </div>
   <p className="series-card__meta">{genre} · {startYear} · {creator}</p>
-  {seasons ? (<p className="series-card__meta"> עונות: {seasons}</p>) : (<p className="series-card__meta" > אין עוד עונות</p>)}
+  {seasons.length > 0 ? (<p className="series-card__meta"> עונות: {seasons.length}</p>) : (<p className="series-card__meta" > אין עוד עונות</p>)}
    {nextYear && (<p className="series-card__next">עונה חדשה ב־ {nextYear}</p>) }
 
 <div className="series-card__actions">
   <button className="btn"onClick={handleSave}>{isSaved ? "★ שמורה" : "☆ לשמור" }</button>
   <button className="btn"onClick={handleShow}>{isShow ? "הסתר פרקים" : "הצג פרקים"}</button>
 </div>
-{isShow && (<SeasonList seasons={seasons} />) }
+
 
 
 

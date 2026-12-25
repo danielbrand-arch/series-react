@@ -13,8 +13,8 @@ return(
             startYear={item.startYear}
             creator={item.creator.name}
             ended={item.ended}
-            nextYear={item?.nextSeason?.year}
-            seasons={item.seasons.length}
+            nextYear={item.nextSeason?.year}
+            seasons={item.seasons}
           />
         ))}        
 </section>
